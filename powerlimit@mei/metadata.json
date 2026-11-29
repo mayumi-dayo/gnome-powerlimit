@@ -1,0 +1,7 @@
+{
+  "uuid": "powerlimit@mei",
+  "name": "Power Limit",
+  "description": "adds a top-bar menu for intel PL1/PL2 power limits via /sys/class/powercap, and a turbo boost toggle",
+  "shell-version": ["50"],
+  "version": 1
+}

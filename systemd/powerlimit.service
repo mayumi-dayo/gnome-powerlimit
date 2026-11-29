@@ -1,0 +1,12 @@
+[Unit]
+Description=Apply Intel PL1/PL2 power limit (powercap)
+After=tuned.service tuned-ppd.service power-profiles-daemon.service
+After=suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/sleep 1
+ExecStart=/usr/local/bin/powerlimit.sh apply
+
+[Install]
+WantedBy=multi-user.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target

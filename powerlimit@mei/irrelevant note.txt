@@ -1,0 +1,1 @@
+icon.png is what gets shown in the gnome top bar; i just used the first png i saw in my downloads but you can change it
