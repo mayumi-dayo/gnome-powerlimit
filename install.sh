@@ -1,5 +1,4 @@
 #!/bin/bash
-# pls run as root!!
 set -e
 cd "$(dirname "$0")"
 [[ $EUID -eq 0 ]] || { echo "Run with sudo" >&2; exit 1; }
